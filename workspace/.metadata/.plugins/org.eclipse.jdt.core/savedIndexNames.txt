@@ -1,3 +1,0 @@
-INDEX VERSION 1.131+/home/notbumer/ass/workspace/.metadata/.plugins/org.eclipse.jdt.core
-1865797976.index
-900586112.index
