@@ -1,0 +1,6 @@
+# editor backups and compiled files
+*~
+*.class
+
+# language server / IDE workspace
+workspace/
