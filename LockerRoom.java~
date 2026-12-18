@@ -1,0 +1,16 @@
+public class LockerRoom{
+    private Locker[] lockers;
+    private int count;
+    
+    public LockerRoom(int capacity){
+	if (capacity < 1){
+	    throw new IllegalArgumentException("capacity must be positive");
+	}
+	lockers = new Locker[capacity];
+    }
+
+    public addLocker(int size){
+	
+    }
+    
+}
